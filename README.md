@@ -1,101 +1,66 @@
-📘 Simple Class and Object Example in Python
+# Python OOP – Student Class Example
 
-📌 Overview
+## Overview
 
-This Python program demonstrates the basic concept of Object-Oriented Programming (OOP) using a class and object.
+This project demonstrates the basic concept of **Object-Oriented Programming (OOP) in Python** by creating a `Student` class and calling its method through an object.
 
-The program creates a Student class with a method that prints a message when called.
+It is a beginner-level program designed to understand how classes, objects, and methods work in Python.
 
-This example helps beginners understand how classes, objects, and methods work in Python.
+## Source Code
 
-⚙️ Source Code
-
+```python
 class Student:
     def display(self):
         print("Hello I am a student")
 
 s1 = Student()
 s1.display()
-🧠 How It Works
-1️⃣ Create a Class
-class Student:
+```
 
-A class is a blueprint for creating objects.
+## Output
 
-Here, Student represents a type of object.
-
-2️⃣ Define a Method
-def display(self):
-
-display() is a method inside the class.
-
-self refers to the current object that calls the method.
-
-3️⃣ Print a Message
-print("Hello I am a student")
-
-This line prints a message when the method is executed.
-
-4️⃣ Create an Object
-s1 = Student()
-
-s1 is an object (instance) of the Student class.
-
-It is created using the class constructor.
-
-5️⃣ Call the Method
-s1.display()
-
-The object s1 calls the display() method.
-
-The message inside the method is printed.
-
-▶️ Output
+```text
 Hello I am a student
-🔑 Key Concepts Demonstrated
+```
 
-Classes
+## Concepts Covered
 
-Objects (Instances)
+- **Class:** A blueprint used to create objects. In this program, `Student` is the class.
+- **Object:** An instance of a class. `s1` is the object created from the `Student` class.
+- **Method:** A function defined inside a class. `display()` is the method that prints a message.
+- **Object Creation:** `Student()` creates an instance of the `Student` class.
+- **Method Calling:** `s1.display()` calls the `display()` method using the object.
 
-Methods
+## How It Works
 
-self keyword
+1. The `Student` class is defined.
+2. The `display()` method is created inside the class.
+3. The `s1` object is created using the `Student` class.
+4. The `display()` method is called using the `s1` object.
+5. The program prints a message to the console.
 
-Basic Object-Oriented Programming
+## Requirements
 
-⏱️ Time Complexity
+- Python 3.x
+- Any Python IDE or code editor (VS Code, PyCharm, IDLE, etc.)
 
-O(1) — The program performs a constant number of operations.
+## How to Run
 
-🚀 Possible Enhancements
+1. Clone the repository or download the Python file.
+2. Open the project in your preferred code editor.
+3. Save the code as `student.py`.
+4. Run the following command:
 
-You can improve the class by adding student details like name and age.
+```bash
+python student.py
+```
 
-Example:
+## Learning Objective
 
-class Student:
-    def __init__(self, name):
-        self.name = name
+The objective of this program is to understand the fundamentals of Python Object-Oriented Programming, including class creation, object instantiation, method definition, and method invocation.
 
-    def display(self):
-        print("Hello I am", self.name)
+## Author
 
-s1 = Student("Pranay")
-s1.display()
+**Pranay Jadhao**
 
-Output:
-
-Hello I am Pranay
-📚 Learning Outcomes
-
-After understanding this program, you will learn:
-
-How to create a class
-
-How to create objects
-
-How methods work inside classes
-
-Basic structure of Object-Oriented Programming in Python
-👨‍💻 This program is a beginner example for learning OOP concepts in Python.
+GitHub: [PRANAY-1234567](https://github.com/PRANAY-1234567)
